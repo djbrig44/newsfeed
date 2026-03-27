@@ -1,0 +1,25 @@
+# AI Adoption — RSS feeds for practical AI use cases
+feeds:
+  - name: Ben's Bites
+    url: https://www.bensbites.com/feed
+
+  - name: The Rundown AI
+    url: https://www.therundown.ai/feed
+
+  - name: AI Snake Oil
+    url: https://aisnakeoil.substack.com/feed
+
+  - name: Marketing AI Institute
+    url: https://www.marketingaiinstitute.com/blog/rss.xml
+
+  - name: Google News — AI Small Business
+    url: https://news.google.com/rss/search?q=AI+small+business&hl=en-US&gl=US&ceid=US:en
+
+  - name: Google News — LLM Workflow Automation
+    url: https://news.google.com/rss/search?q=LLM+workflow+automation&hl=en-US&gl=US&ceid=US:en
+
+  - name: Google News — AI Agents Business
+    url: https://news.google.com/rss/search?q=AI+agents+business+productivity&hl=en-US&gl=US&ceid=US:en
+
+  - name: Hacker News — AI Productivity
+    url: https://hnrss.org/newest?q=AI+productivity&points=50

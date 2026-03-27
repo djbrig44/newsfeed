@@ -1,0 +1,6 @@
+.env
+seen_links.db
+output/
+__pycache__/
+*.pyc
+.DS_Store

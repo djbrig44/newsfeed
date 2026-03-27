@@ -1,0 +1,25 @@
+# Music Marketing — RSS feeds for music industry marketing and promotion
+feeds:
+  - name: Music Business Worldwide
+    url: https://www.musicbusinessworldwide.com/feed/
+
+  - name: Hypebot
+    url: https://www.hypebot.com/feed
+
+  - name: Music Ally
+    url: https://musically.com/feed/
+
+  - name: Digital Music News
+    url: https://www.digitalmusicnews.com/feed/
+
+  - name: Google News — Music Marketing Strategy
+    url: https://news.google.com/rss/search?q=music+marketing+strategy&hl=en-US&gl=US&ceid=US:en
+
+  - name: Google News — Independent Artist Promotion
+    url: https://news.google.com/rss/search?q=independent+artist+promotion&hl=en-US&gl=US&ceid=US:en
+
+  - name: Google News — Spotify Playlist Marketing
+    url: https://news.google.com/rss/search?q=Spotify+playlist+marketing&hl=en-US&gl=US&ceid=US:en
+
+  - name: Google News — Music Sync Licensing
+    url: https://news.google.com/rss/search?q=music+sync+licensing&hl=en-US&gl=US&ceid=US:en
